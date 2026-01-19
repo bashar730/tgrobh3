@@ -1,0 +1,9 @@
+# secrets
+shared/config.json
+**/*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
